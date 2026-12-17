@@ -1,0 +1,5 @@
+id;type;name;minLimit;maxLimit;currentValue;hasMeasurement
+1;TEMPERATURE;Офис – стая 101;18.00;26.00;0.00;0
+2;HUMIDITY;Склад – влажност;30.00;60.00;0.00;0
+3;PRESSURE;Метеостанция – покрив;990.00;1030.00;0.00;0
+4;TEMPERATURE;Сървърно помещение;15.00;24.00;0.00;0
